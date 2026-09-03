@@ -1,6 +1,6 @@
 # HomoGenius
 
-Paper: https://arxiv.org/abs/2404.07943 , if it is useful for you, please cite the paper and give a star to the repo.
+Paper: https://doi.org/10.1016/j.ijmecsci.2026.111388 or https://arxiv.org/abs/2404.07943 , if it is useful for you, please cite the paper and give a star to the repo.
 
 ![HomoGenius Method Overview](HomoGenius.png)
 
